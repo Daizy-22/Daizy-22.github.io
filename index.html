@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio - Daizy Momha 🌼</title>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#f0f4f5; color:#1d3b3a; line-height:1.6; scroll-behavior:smooth; }
+
+  /* Header full-screen */
+  .hero {
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#1d4e5f,#3aa99e);
+    color:rgb(8, 8, 8);
+    text-align:center;
+    padding:0 20px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero h1 { font-size:3em; margin-bottom:10px; opacity:0; transform:translateY(30px); transition: all 1s ease; }
+  .hero h2 { font-size:1.5em; font-weight:normal; margin-bottom:20px; opacity:0; transform:translateY(30px); transition: all 1s ease 0.3s; }
+  .hero p { max-width:700px; font-size:1.1em; opacity:0; transform:translateY(30px); transition: all 1s ease 0.6s; }
+  .hero .nav-buttons { margin-top:25px; display:flex; flex-wrap:wrap; justify-content:center; gap:15px; }
+  .hero .nav-buttons button {
+    padding:10px 20px; border:none; border-radius:25px;
+    background:#3aa99e; color:white; font-size:1em; cursor:pointer; transition:0.3s;
+  }
+  .hero .nav-buttons button:hover { background:#1d4e5f; }
+
+  /* Sections */
+  section { padding:80px 20px; }
+  section:nth-child(even) { background:#ffffff; }
+  section:nth-child(odd) { background:#e6f9f8; }
+
+  h3 { color:#1d4e5f; margin-bottom:40px; font-size:2em; text-align:center; position:relative; }
+  h3::after { content:""; width:60px; height:3px; background:#3aa99e; display:block; margin:10px auto 0; border-radius:3px; }
+
+  /* Grille cartes */
+  .card-container { display:grid; gap:20px; justify-content:center; }
+  .card {
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity:0; transform:translateY(30px);
+  }
+  .card.visible { opacity:1; transform:translateY(0); }
+  .card:hover { transform:scale(1.05); box-shadow:0 15px 30px rgba(0,0,0,0.12); cursor:pointer; }
+  .card h4 { color:#1d4e5f; margin-bottom:10px; font-size:1.2em; }
+  .card p { margin:5px 0; font-size:0.95em; }
+  a { color:#1d4e5f; text-decoration:none; font-weight:bold; }
+  a:hover { color:#14403d; }
+
+  /* Layout 2 colonnes */
+  .dual-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+
+  /* Grille projets mise en avant */
+  .projects-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:30px; justify-content:center; }
+
+  /* Contact */
+  .contact { text-align:center; margin-bottom:50px; }
+  .contact a { margin:0 10px; display:inline-block; }
+
+  /* Back to top */
+  #backTop { position:fixed; bottom:30px; right:30px; background:#3aa99e; color:white; padding:12px 16px; border-radius:50%; font-size:20px; cursor:pointer; display:none; box-shadow:0 4px 12px rgba(0,0,0,0.2); }
+
+  @media(max-width:600px){ .card { width:100%; } .hero .nav-buttons { flex-direction:column; } }
+</style>
+</head>
+<body>
+
+<!-- Header / présentation -->
+<section class="hero">
+  <h1 id="hero-title">Daizy Momha 🌼</h1>
+  <h2 id="hero-subtitle">Étudiante en informatique / Futur DevOps</h2>
+  <p id="hero-text">
+    Passionnée par le développement et les systèmes, je recherche une alternance ou un stage en <strong>DevOps</strong> et <strong>Fullstack</strong>. Je combine mes compétences techniques avec un fort esprit collaboratif et je prépare mon titre DevOps en fin d’année.
+  </p>
+  <div class="nav-buttons">
+    <button onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'})">Compétences</button>
+    <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">Projets</button>
+    <button onclick="document.getElementById('stages').scrollIntoView({behavior:'smooth'})">Expériences</button>
+    <button onclick="document.getElementById('formation').scrollIntoView({behavior:'smooth'})">Formation</button>
+    <button onclick="document.getElementById('softs').scrollIntoView({behavior:'smooth'})">Soft Skills</button>
+    <button onclick="document.getElementById('interests').scrollIntoView({behavior:'smooth'})">Centres d’intérêt</button>
+    <button onclick="document.getElementById('languages').scrollIntoView({behavior:'smooth'})">Langues</button>
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+  </div>
+</section>
+
+<!-- Compétences Techniques -->
+<section id="skills">
+  <h3>Compétences Techniques</h3>
+
+  <h4>Langages de programmation</h4>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
+    <div class="card">Python</div>
+    <div class="card">C</div>
+    <div class="card">JavaScript</div>
+     <div class="card">HTML / CSS</div>
+    <div class="card">SQL / PostgreSQL</div>
+  </div>
+
+  <h4>Frameworks & Librairies</h4>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
+    <div class="card">Node.js</div>
+    <div class="card">React</div>
+    <div class="card">Django / Flask</div>
+  </div>
+
+  <h4>Outils & Environnements</h4>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
+    <div class="card">Git – Workflow collaboratif et versioning</div>
+    <div class="card">Docker / Automatisation / Bash</div>
+    <div class="card">Linux / Réseaux / Web</div>
+    <div class="card">Pack Office – Word, Excel, PowerPoint</div>
+  </div>
+
+  <h4>Méthodologies</h4>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
+    <div class="card">Agile & Scrum</div>
+  </div>
+</section>
+
+
+<!-- Stages & Expériences -->
+<section id="stages">
+  <h3>Stages & Expériences</h3>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
+    <div class="card">Stage Réseaux & Cybersécurité – Wilson Technologie</div>
+    <div class="card">Chargée protection données & sécurisation – Sodassint SARL</div>
+    <div class="card">Stagiaire Informatique – Club des Jeunes Aveugles Réhabilités du Cameroun</div>
+    <div class="card">Assistante analyse sécurité réseau – Orange Cameroun</div>
+  </div>
+</section>
+
+<!-- Formation -->
+<section id="formation">
+  <h3>Formation</h3>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
+    <div class="card">2021 – GCE Advanced Level – Complexe Scolaire Bilingue Marie Albert Prestige</div>
+    <div class="card">2022-2024 – Classes Préparatoires MPSI – Prepas Internationales</div>
+    <div class="card">2024-2025 – Stage Réseaux & Cybersécurité - Wilson Technologie (en parallèle Udemy Online Classes)</div>
+    <div class="card">2025 – En cours – École IT</div>
+  </div>
+</section>
+
+<!-- Projets -->
+<section id="projects">
+  <h3>Projets</h3>
+  <div class="projects-grid">
+    <div class="card">
+      <h4>HyperFresh</h4>
+      <p>MVP anti-gaspillage pour une chaîne d’hypermarchés fictive. Transforme les invendus en opportunité commerciale, fidélise les étudiants et améliore l’image RSE.</p>
+      <p><a href="https://github.com/Daizy-22/HyperFresh" target="_blank">Voir le projet sur GitHub</a></p>
+    </div>
+    <div class="card">
+      <h4>FinanceManager Pro</h4>
+      <p>Application web SaaS pour PME, intégrant comptabilité, facturation, trésorerie et reporting pour centraliser et automatiser les processus.</p>
+      <p><a href="https://github.com/Daizy-22/FinanceManagerPro" target="_blank">Voir le projet sur GitHub</a></p>
+    </div>
+    <div class="card">
+      <h4>TP SQL collaboratif</h4>
+      <p>Projet en groupe sur SQL / PostgreSQL visant à concevoir et interroger une base de données complète, avec import/export et scripts d’analyse.</p>
+      <p><a href="https://github.com/Daizy-22/TP-SQL" target="_blank">Voir le projet sur GitHub</a></p>
+    </div>
+    <div class="card">
+      <h4>Site Web RHProAfrica</h4>
+      <p>Conception et développement d’un site vitrine professionnel pour une entreprise spécialisée en recrutement international et services RH. Le site présente les services, la mission et les expertises de l’entreprise avec une navigation fluide et un design responsive. Projet réalisé en HTML, CSS et JavaScript, mettant en avant mes compétences en structuration, intégration web et mise en ligne d’un site pour un client réel.</p>
+      <p><a href="https://rhproafrica.com" target="_blank">Voir le site en ligne</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- Soft Skills -->
+<section id="softs">
+  <h3>Soft Skills</h3>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
+    <div class="card">Communication</div>
+    <div class="card">Travail en équipe</div>
+    <div class="card">Adaptabilité</div>
+    <div class="card">Résolution de problèmes</div>
+    <div class="card">Esprit analytique</div>
+    <div class="card">Gestion du temps</div>
+    <div class="card">Apprentissage continu / curiosité</div>
+  </div>
+</section>
+
+<!-- Centres d’intérêt -->
+<section id="interests">
+  <h3>Centres d’intérêt</h3>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
+    <div class="card">Échecs – stratégie et réflexion</div>
+    <div class="card">Paddle – sport et équilibre</div>
+    <div class="card">Lecture / auto-formation</div>
+    <div class="card">Musique</div>
+    <div class="card">Voyages</div>
+    <div class="card">Programmation créative</div>
+  </div>
+</section>
+<!-- Langues -->
+<section id="languages">
+  <h3>Langues</h3>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
+    <div class="card">
+      <h4>Français</h4>
+      <p>Langue maternelle</p>
+    </div>
+    <div class="card">
+      <h4>Anglais</h4>
+      <p>Bilingue</p>
+    </div>
+    <div class="card">
+      <h4>Chinois</h4>
+      <p>Notions / intermédiaire</p>
+    </div>
+    <div class="card">
+      <h4>Espagnol</h4>
+      <p>Notions</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h3>Contact</h3>
+  <p>Email : <a href="mailto:daisymomha@gmail.com">daisymomha@gmail.com</a></p>
+  <p>GitHub : <a href="https://github.com/Daizy-22" target="_blank">github.com/Daizy-22</a></p>
+  <p>LinkedIn : <a href="https://www.linkedin.com/in/daizy-momha-aa1503241" target="_blank">linkedin.com/in/daizy-momha-aa1503241</a></p>
+  <p>Telephone : <a href="+33753969898">+33753969898</a></p>
+</section>
+
+<!-- Back to top -->
+<div id="backTop">&#8679;</div>
+
+<script>
+  // Fade-in hero text
+  window.addEventListener('load', ()=>{
+    document.getElementById('hero-title').style.opacity = 1;
+    document.getElementById('hero-title').style.transform = 'translateY(0)';
+    document.getElementById('hero-subtitle').style.opacity = 1;
+    document.getElementById('hero-subtitle').style.transform = 'translateY(0)';
+    document.getElementById('hero-text').style.opacity = 1;
+    document.getElementById('hero-text').style.transform = 'translateY(0)';
+  });
+
+  // Fade-in cartes au scroll
+  const cards = document.querySelectorAll('.card');
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+      }
+    });
+  }, {threshold:0.2});
+  cards.forEach(card=>observer.observe(card));
+
+  // Back to top
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', ()=>{
+    if(window.scrollY>300){ backTop.style.display='block'; }
+    else{ backTop.style.display='none'; }
+  });
+  backTop.addEventListener('click', ()=>{ window.scrollTo({top:0, behavior:'smooth'}); });
+</script>
+
+</body>
+</html>
