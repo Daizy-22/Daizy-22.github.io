@@ -2,233 +2,254 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>Portfolio - Daizy Momha 🌼 | Cybersécurité</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daizy Momha 🌼 | Cybersécurité, Réseaux &amp; Cloud</title>
+<meta name="description" content="Portfolio de Daizy Momha, étudiante en Mastère Cybersécurité, Réseaux & Cloud à l'EFREI, à la recherche d'une alternance de 24 mois.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Header / présentation -->
-<section class="hero">
-  <h1 id="hero-title">Daizy Momha 🌼</h1>
-  <h2 id="hero-subtitle">Étudiante en Cybersécurité, Réseaux &amp; Cloud – EFREI Paris</h2>
-  <p id="hero-text">
-    Étudiante en Bac+4 Cybersécurité, Réseaux &amp; Cloud à l'EFREI, je recherche une <strong>alternance de 24 mois</strong> en cybersécurité : <strong>SOC</strong>, gestion des vulnérabilités, <strong>IT Security / IAM</strong>, systèmes et réseaux. J'ai déjà analysé des alertes dans un SIEM chez Orange Cameroun et administré des environnements Windows / Linux chez Wilson Technologie.
-  </p>
-  <div class="nav-buttons">
-    <button onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'})">Compétences</button>
-    <button onclick="document.getElementById('certifs').scrollIntoView({behavior:'smooth'})">Certifications</button>
-    <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">Projets</button>
-    <button onclick="document.getElementById('stages').scrollIntoView({behavior:'smooth'})">Expériences</button>
-    <button onclick="document.getElementById('formation').scrollIntoView({behavior:'smooth'})">Formation</button>
-    <button onclick="document.getElementById('softs').scrollIntoView({behavior:'smooth'})">Soft Skills</button>
-    <button onclick="document.getElementById('interests').scrollIntoView({behavior:'smooth'})">Centres d’intérêt</button>
-    <button onclick="document.getElementById('languages').scrollIntoView({behavior:'smooth'})">Langues</button>
-    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="topbar">
+  <a class="brand" href="#top">Daizy Momha <span aria-hidden="true">🌼</span></a>
+  <nav aria-label="Navigation principale">
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact" class="nav-cta">Me contacter</a>
+  </nav>
+</header>
+
+<main id="contenu">
+
+<section class="hero" id="top">
+  <div class="hero-text">
+    <h1>Daizy Momha</h1>
+    <p class="role">Étudiante en Mastère Cybersécurité, Réseaux &amp; Cloud à l'EFREI Paris</p>
+    <p class="intro">Je cherche une <strong>alternance de 24 mois</strong> en cybersécurité : SOC, gestion des vulnérabilités, IT Security / IAM, systèmes et réseaux. J'ai déjà qualifié des alertes dans un SIEM chez Orange Cameroun et administré des environnements Windows et Linux chez Wilson Technologie.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+      <a class="btn btn-ghost" href="mailto:daisymomha@gmail.com">M'écrire</a>
+    </div>
+    <dl class="facts">
+      <div><dt>Recherche</dt><dd>Alternance 24 mois, 2 semaines en entreprise / 1 semaine à l'école</dd></div>
+      <div><dt>Lieu</dt><dd>Île-de-France (Neuilly-Plaisance)</dd></div>
+      <div><dt>Langues</dt><dd>Français natif, anglais bilingue</dd></div>
+    </dl>
+  </div>
+
+  <svg class="daisy" viewBox="-110 -110 220 220" role="img" aria-label="Une marguerite">
+    <g class="petals">
+      <ellipse rx="17" ry="52" transform="rotate(0) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(30) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(60) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(90) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(120) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(150) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(180) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(210) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(240) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(270) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(300) translate(0 -54)"/>
+      <ellipse rx="17" ry="52" transform="rotate(330) translate(0 -54)"/>
+    </g>
+    <circle class="heart" r="30"/>
+    <path class="shield" d="M0 -16 L13 -10 V1 C13 9 7 14 0 17 C-7 14 -13 9 -13 1 V-10 Z"/>
+  </svg>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <div class="skills">
+    <div class="skill-group">
+      <h3>Cybersécurité</h3>
+      <ul>
+        <li>SIEM : analyse de logs, qualification et corrélation d'alertes</li>
+        <li>Microsoft Defender, CVSS, OWASP Top 10</li>
+        <li>Audit réseau avec Nmap et Wireshark</li>
+        <li>ISO 27001 / 27002 / 27005, EBIOS RM, NIST</li>
+        <li>PCA / PRA et sauvegarde</li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h3>Systèmes et réseaux</h3>
+      <ul>
+        <li>Windows / Windows Server, Active Directory</li>
+        <li>Linux (Debian)</li>
+        <li>TCP/IP, DNS, DHCP, VLAN, VPN, pare-feu</li>
+        <li>VMware, Docker</li>
+        <li>GLPI, ITIL, support N1 / N2</li>
+      </ul>
+    </div>
+    <div class="skill-group">
+      <h3>Code et données</h3>
+      <ul>
+        <li>Python, PowerShell, Bash</li>
+        <li>SQL : MySQL, PostgreSQL, MongoDB</li>
+        <li>JavaScript, HTML / CSS, React, Node.js, API REST</li>
+        <li>Git, GitHub, GitLab</li>
+        <li>Power BI, Excel</li>
+      </ul>
+    </div>
+  </div>
+  <p class="soft"><strong>Qualités :</strong> communication, travail en équipe, adaptabilité, résolution de problèmes, esprit analytique, gestion du temps, curiosité.</p>
+</section>
+
+<section id="projets">
+  <h2>Projets</h2>
+
+  <h3 class="sub">Cybersécurité et infrastructure</h3>
+  <div class="projects featured">
+    <article class="project">
+      <p class="status status-live">En cours, rendu janvier 2027</p>
+      <h4>Sécurisation du SI d'un hôpital (MSPR)</h4>
+      <p>Projet de groupe à trois : maquette du SI d'un centre hospitalier fictif sur VMware, avec Active Directory, un pare-feu OPNsense et le SIEM Wazuh.</p>
+      <p><strong>Ma partie :</strong> VM PACS / IRM et sauvegarde, sauvegarde hors domaine, PRA, coordination de l'équipe et dépôt Git.</p>
+      <ul class="tags"><li>VMware</li><li>Active Directory</li><li>OPNsense</li><li>Wazuh</li><li>PRA</li></ul>
+    </article>
+    <article class="project">
+      <p class="status">Terminé, octobre 2026</p>
+      <h4>DevSecOps : OWASP Top 10 2025</h4>
+      <p>Projet de groupe à l'EFREI : identification d'une vulnérabilité avec des outils dédiés, correction proposée puis vérifiée, environnement de test et procédure de mise en œuvre réutilisée par les autres groupes.</p>
+      <ul class="tags"><li>OWASP</li><li>DevSecOps</li><li>Procédure</li></ul>
+    </article>
+    <article class="project">
+      <p class="status">Terminé, décembre 2026</p>
+      <h4>Service desk GLPI</h4>
+      <p>GLPI installé sur Debian 13 (SSH, MariaDB, cron) et configuré selon ITIL : groupes N1 / N2 / N3, SLA / OLA, escalades, règles métier, gabarits, problèmes et changements, base de connaissances et tableau de bord.</p>
+      <ul class="tags"><li>GLPI</li><li>Debian</li><li>ITIL</li><li>MariaDB</li></ul>
+    </article>
+  </div>
+
+  <h3 class="sub">Développement et conception</h3>
+  <div class="projects">
+    <article class="project small">
+      <h4><a href="https://github.com/Daizy-22/FinanceManagementPro">FinanceManager Pro</a></h4>
+      <p>Application SaaS de gestion financière pour PME : comptabilité, facturation, trésorerie, rapports et double authentification. Suite de tests d'API en Python.</p>
+      <ul class="tags"><li>FastAPI</li><li>MongoDB</li><li>React</li><li>2FA</li></ul>
+    </article>
+    <article class="project small">
+      <h4><a href="https://github.com/Daizy-22/Just_Eco_Box">JustEcoBox</a></h4>
+      <p>Application web anti-gaspillage : les invendus d'un hypermarché deviennent des paniers à prix réduits pour les étudiants. Prototype et dossier technique complet.</p>
+      <ul class="tags"><li>JavaScript</li><li>API REST</li><li>RGPD</li></ul>
+    </article>
+    <article class="project small">
+      <h4><a href="https://github.com/Daizy-22/HyperFresh">HyperFresh</a></h4>
+      <p>Dossier de conception d'une application anti-gaspillage pour étudiants : API documentée (OpenAPI), base de données, maquettes, sécurité et RGPD.</p>
+      <ul class="tags"><li>OpenAPI</li><li>Maquettes</li><li>RGPD</li></ul>
+    </article>
+    <article class="project small">
+      <h4><a href="https://github.com/Daizy-22/Tp-sql-Groupe-Daizy-Evrad">TP SQL EduCore</a></h4>
+      <p>Base de données d'une plateforme de cours en ligne, en binôme : modélisation, requêtes d'analyse, vues, index avec EXPLAIN et transactions.</p>
+      <ul class="tags"><li>MySQL</li><li>Index</li><li>Transactions</li></ul>
+    </article>
+    <article class="project small">
+      <h4><a href="https://rhproafrica.com">Site RHProAfrica</a></h4>
+      <p>Site vitrine responsive, conçu et mis en ligne pour une vraie entreprise de recrutement international et de services RH.</p>
+      <ul class="tags"><li>HTML / CSS</li><li>JavaScript</li><li>Client réel</li></ul>
+    </article>
   </div>
 </section>
 
-<!-- Compétences Techniques -->
-<section id="skills">
-  <h3>Compétences Techniques </h3>
-
-  <h4>Cybersécurité</h4>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-    <div class="card">SIEM – analyse de logs et qualification d'alertes</div>
-    <div class="card">Microsoft Defender / CVSS / OWASP Top 10</div>
-    <div class="card">Audit réseau – Nmap, Wireshark</div>
-    <div class="card">ISO 27001 / 27002 / 27005, EBIOS RM, NIST</div>
-    <div class="card">PCA / PRA et sauvegarde</div>
-  </div>
-
-  <h4>Systèmes &amp; Réseaux</h4>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-    <div class="card">Windows / Windows Server, Active Directory</div>
-    <div class="card">Linux (Debian)</div>
-    <div class="card">TCP/IP, DNS, DHCP, VLAN, VPN, pare-feu</div>
-    <div class="card">VMware, Docker</div>
-    <div class="card">GLPI, ITIL, support N1 / N2</div>
-  </div>
-
-  <h4>Langages de programmation</h4>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-    <div class="card">Python</div>
-    <div class="card">C</div>
-    <div class="card">JavaScript</div>
-     <div class="card">HTML / CSS</div>
-    <div class="card">SQL </div>
-    <div class="card">PowerShell / Bash</div>
-  </div>
-
-  <h4>Frameworks & Librairies & Technologies Backend</h4>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-    <div class="card">React</div>
-    <div class="card">Django / Flask</div>
-    <div class="card">Node.js</div>
-     <div class="card">API / REST</div>
-  </div>
-<h4>Bases de données</h4>
-   <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-     <div class="card">MongoDB</div>
-     <div class="card">PostgreSQL</div>
-     <div class="card">MySQL</div>
-   </div>
-
-  <h4>Outils & Environnements</h4>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-    <div class="card">Git – Workflow collaboratif et versioning</div>
-    <div class="card">Docker / Automatisation / Bash</div>
-    <div class="card">Linux / Réseaux / Web</div>
-    <div class="card">Pack Office – Word, Excel, PowerPoint</div>
-  </div>
-
-  <h4>Méthodologies</h4>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-    <div class="card">Agile & Scrum</div>
-  </div>
-</section>
-
-
-<!-- Stages & Expériences -->
-<section id="stages">
-  <h3>Stages & Expériences</h3>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
-    <div class="card">Stage Réseaux & Cybersécurité – Wilson Technologie</div>
-    <div class="card">Chargée protection données & sécurisation – Sodassint SARL</div>
-    <div class="card">Stagiaire Informatique – Club des Jeunes Aveugles Réhabilités du Cameroun</div>
-    <div class="card">Assistante analyse sécurité réseau – Orange Cameroun</div>
-  </div>
-</section>
-
-<!-- Formation -->
-<section id="formation">
-  <h3>Formation</h3>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
-    <div class="card">2021 – GCE Advanced Level – <strong>Complexe Scolaire Bilingue Marie Albert Prestige</strong></div>
-    <div class="card">2022-2024 – Classes Préparatoires MPSI –<strong>Prepas Internationales</strong> </div>
-    <div class="card">2024-2025 – Stage Réseaux & Cybersécurité - <strong> Wilson Technologie</strong> (en parallèle Udemy Online Classes)</div>
-    <div class="card">2025-2026 – Bac+3 – <strong> École IT, Orléans </strong><br> Architecture des systèmes d'information</div>
-    <div class="card">2026-2028 – En cours – <strong> EFREI Paris </strong><br> Mastère Cybersécurité, Réseaux &amp; Cloud</div>
-  </div>
-</section>
-
-<!-- Certifications -->
-<section id="certifs">
-  <h3>Certifications</h3>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
-    <div class="card">✅ Cisco – <strong>Ethical Hacker</strong></div>
-    <div class="card">✅ Cisco – <strong>Introduction to Cybersecurity</strong></div>
-    <div class="card">✅ Cisco – <strong>Networking Basics</strong></div>
-    <div class="card">📚 CompTIA <strong>Security+</strong> – en préparation</div>
-    <div class="card">🎯 Pratique régulière sur <strong>TryHackMe</strong> et <strong>HackTheBox</strong></div>
-  </div>
-</section>
-
-<!-- Projets -->
-<section id="projects">
-  <h3>Projets</h3>
-  <div class="projects-grid">
-    <div class="card">
-      <h4>🔐 MSPR – Sécurisation du SI d'un hôpital</h4>
-      <p>Projet de groupe (EFREI, en cours, rendu janvier 2027) : maquette du SI d'un centre hospitalier fictif sur VMware, avec Active Directory, pare-feu OPNsense et SIEM Wazuh. Ma partie : VM PACS / IRM / sauvegarde, sauvegarde hors domaine, PRA, coordination de l'équipe et dépôt Git.</p>
+<section id="parcours">
+  <h2>Parcours</h2>
+  <div class="two-cols">
+    <div>
+      <h3>Expériences</h3>
+      <ol class="timeline">
+        <li>
+          <p class="when">Sept. 2024 – mai 2025</p>
+          <h4>Technicienne systèmes et réseaux, Wilson Technologie</h4>
+          <p>Administration d'environnements Windows / Linux et de services réseau (DHCP, DNS, VLAN), gestion des accès, incidents de niveau 1, documentation des interventions.</p>
+        </li>
+        <li>
+          <p class="when">Avril – sept. 2023</p>
+          <h4>Assistante analyse sécurité réseau, Orange Cameroun</h4>
+          <p>Analyse et qualification d'alertes dans un SIEM, analyse de logs, corrélation d'événements et préparation des escalades d'incidents.</p>
+        </li>
+        <li>
+          <p class="when">Juillet – sept. 2022</p>
+          <h4>Protection des données et sécurisation, Sodassint SARL</h4>
+          <p>Sécurisation des données sensibles et des postes, déploiement de correctifs, opérations de sauvegarde.</p>
+        </li>
+        <li>
+          <p class="when">Bénévolat et stage</p>
+          <h4>Club des Jeunes Aveugles Réhabilités du Cameroun</h4>
+          <p>Actions de sensibilisation à l'informatique et à la sécurité auprès d'un public non spécialiste, avec création de supports.</p>
+        </li>
+      </ol>
     </div>
-    <div class="card">
-      <h4>🛡️ DevSecOps – OWASP Top 10 2025</h4>
-      <p>Projet de groupe (EFREI, octobre 2026) : identification d'une vulnérabilité avec des outils dédiés, correction proposée et vérifiée, environnement de test pour valider les outils et procédure de mise en œuvre réutilisable par les autres groupes.</p>
-    </div>
-    <div class="card">
-      <h4>🎫 Service desk GLPI</h4>
-      <p>GLPI installé sur Debian 13 (SSH, MariaDB, cron) et configuré selon ITIL : catégories, groupes N1 / N2 / N3, SLA / OLA, escalades, règles métier, gabarits, problèmes et changements, base de connaissances et tableau de bord.</p>
-    </div>
-    <div class="card">
-      <h4>HyperFresh</h4>
-      <p>MVP anti-gaspillage pour une chaîne d’hypermarchés fictive. Transforme les invendus en opportunité commerciale, fidélise les étudiants et améliore l’image RSE.</p>
-      <p><a href="https://github.com/Daizy-22/HyperFresh" target="_blank">Voir le projet sur GitHub</a></p>
-    </div>
-    <div class="card">
-      <h4>FinanceManager Pro</h4>
-      <p>Application web SaaS pour PME, intégrant comptabilité, facturation, trésorerie et reporting pour centraliser et automatiser les processus.</p>
-      <p><a href="https://github.com/Daizy-22/FinanceManagementPro" target="_blank">Voir le projet sur GitHub</a></p>
-    </div>
-    <div class="card">
-      <h4>TP SQL collaboratif</h4>
-      <p>Projet en groupe sur MySQL : base de données d'une plateforme de cours en ligne, avec modélisation, requêtes d'analyse, vues, index (EXPLAIN) et transactions.</p>
-      <p><a href="https://github.com/Daizy-22/Tp-sql-Groupe-Daizy-Evrad" target="_blank">Voir le projet sur GitHub</a></p>
-    </div>
-    <div class="card">
-      <h4>Site Web RHProAfrica</h4>
-      <p>Conception et développement d’un site vitrine professionnel pour une entreprise spécialisée en recrutement international et services RH. Le site présente les services, la mission et les expertises de l’entreprise avec une navigation fluide et un design responsive. Projet réalisé en HTML, CSS et JavaScript, mettant en avant mes compétences en structuration, intégration web et mise en ligne d’un site pour un client réel.</p>
-      <p><a href="https://rhproafrica.com" target="_blank">Voir le site en ligne</a></p>
-    </div>
-  <div class="card">
-      <h4>Just eco Box</h4>
-      <p>Conception d’une appli anti-gaspi stratégique simulant la gestion d’un hypermarché confronté au gaspillage alimentaire et à la perte de clientèle étudiante.
-
-Le projet propose une solution propriétaire permettant de transformer les invendus (DLC courtes, fruits/légumes non conformes, surplus traiteur) en opportunité commerciale via un système de paniers optimisés et de fidélisation directe.</p>
-      <p><a href="https://github.com/Daizy-22/Just_Eco_Box" target="_blank">Voir le projet sur GitHub</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- Soft Skills -->
-<section id="softs">
-  <h3>Soft Skills</h3>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
-    <div class="card">Communication</div>
-    <div class="card">Travail en équipe</div>
-    <div class="card">Adaptabilité</div>
-    <div class="card">Résolution de problèmes</div>
-    <div class="card">Esprit analytique</div>
-    <div class="card">Gestion du temps</div>
-    <div class="card">Apprentissage continu / curiosité</div>
-  </div>
-</section>
-
-<!-- Centres d’intérêt -->
-<section id="interests">
-  <h3>Centres d’intérêt</h3>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
-    <div class="card">Échecs – stratégie et réflexion</div>
-    <div class="card">Paddle – sport et équilibre</div>
-    <div class="card">Lecture / auto-formation</div>
-    <div class="card">Musique</div>
-    <div class="card">Voyages</div>
-    <div class="card">Programmation créative</div>
-  </div>
-</section>
-<!-- Langues -->
-<section id="languages">
-  <h3>Langues</h3>
-  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
-    <div class="card">
-      <h4>Français</h4>
-      <p>Langue maternelle</p>
-    </div>
-    <div class="card">
-      <h4>Anglais</h4>
-      <p>Bilingue</p>
-    </div>
-    <div class="card">
-      <h4>Chinois</h4>
-      <p>Notions / intermédiaire</p>
-    </div>
-    <div class="card">
-      <h4>Espagnol</h4>
-      <p>Notions</p>
+    <div>
+      <h3>Formation</h3>
+      <ol class="timeline">
+        <li>
+          <p class="when">2026 – 2028</p>
+          <h4>EFREI Paris</h4>
+          <p>Mastère Cybersécurité, Réseaux &amp; Cloud (en cours)</p>
+        </li>
+        <li>
+          <p class="when">2025 – 2026</p>
+          <h4>École IT, Orléans</h4>
+          <p>Bac+3 Architecture des systèmes d'information</p>
+        </li>
+        <li>
+          <p class="when">2022 – 2024</p>
+          <h4>Prépas Internationales</h4>
+          <p>Classe préparatoire MPSI</p>
+        </li>
+        <li>
+          <p class="when">2021</p>
+          <h4>Complexe Scolaire Bilingue Marie Albert Prestige</h4>
+          <p>GCE Advanced Level</p>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- Contact -->
+<section id="certifications">
+  <h2>Certifications</h2>
+  <ul class="certs">
+    <li><span class="badge done">Obtenue</span> Cisco Ethical Hacker</li>
+    <li><span class="badge done">Obtenue</span> Cisco Introduction to Cybersecurity</li>
+    <li><span class="badge done">Obtenue</span> Cisco Networking Basics</li>
+    <li><span class="badge wip">En préparation</span> CompTIA Security+</li>
+  </ul>
+  <p class="practice">Je m'entraîne aussi régulièrement sur TryHackMe et HackTheBox.</p>
+
+  <div class="extras">
+    <div>
+      <h3>Langues</h3>
+      <p>Français (natif), anglais (bilingue), chinois (notions à intermédiaire), espagnol (notions)</p>
+    </div>
+    <div>
+      <h3>Centres d'intérêt</h3>
+      <p>Échecs, paddle, lecture et auto-formation, musique, voyages, programmation créative</p>
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="contact">
-  <h3>Contact</h3>
-  <p>Email : <a href="mailto:daisymomha@gmail.com">daisymomha@gmail.com</a></p>
-  <p>GitHub : <a href="https://github.com/Daizy-22" target="_blank">github.com/Daizy-22</a></p>
- <p>Linkedin : <a href="https://www.linkedin.com/in/daizy-momha" target="_blank">linkedin.com/in/daizy-momha</a></p>
-  <p>Telephone : <a href="+33753969898">+33753969898</a></p>
+  <h2>Travaillons ensemble</h2>
+  <p>Vous cherchez une alternante en cybersécurité ? Écrivez-moi ou appelez-moi.</p>
+  <ul class="contact-links">
+    <li><a href="mailto:daisymomha@gmail.com">daisymomha@gmail.com</a></li>
+    <li><a href="tel:+33753969898">07 53 96 98 98</a></li>
+    <li><a href="https://www.linkedin.com/in/daizy-momha">LinkedIn</a></li>
+    <li><a href="https://github.com/Daizy-22">GitHub</a></li>
+  </ul>
 </section>
 
-<!-- Back to top -->
-<div id="backTop">&#8679;</div>
+</main>
+
+<footer>Daizy Momha 🌼 · 2026</footer>
+
+<button id="backTop" aria-label="Revenir en haut de la page">↑</button>
 <script src="script.js"></script>
 </body>
 </html>
