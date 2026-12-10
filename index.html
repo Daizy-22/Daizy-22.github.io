@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>Portfolio - Daizy Momha 🌼</title>
+<title>Portfolio - Daizy Momha 🌼 | Cybersécurité</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -10,12 +10,13 @@
 <!-- Header / présentation -->
 <section class="hero">
   <h1 id="hero-title">Daizy Momha 🌼</h1>
-  <h2 id="hero-subtitle">Étudiante en informatique / Futur DevOps</h2>
+  <h2 id="hero-subtitle">Étudiante en Cybersécurité, Réseaux &amp; Cloud – EFREI Paris</h2>
   <p id="hero-text">
-    Passionnée par le développement et les systèmes, je recherche une alternance ou un stage en <strong>DevOps</strong> et <strong>Fullstack</strong>. Je combine mes compétences techniques avec un fort esprit collaboratif et je prépare mon titre DevOps en fin d’année.
+    Étudiante en Bac+4 Cybersécurité, Réseaux &amp; Cloud à l'EFREI, je recherche une <strong>alternance de 24 mois</strong> en cybersécurité : <strong>SOC</strong>, gestion des vulnérabilités, <strong>IT Security / IAM</strong>, systèmes et réseaux. J'ai déjà analysé des alertes dans un SIEM chez Orange Cameroun et administré des environnements Windows / Linux chez Wilson Technologie.
   </p>
   <div class="nav-buttons">
     <button onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'})">Compétences</button>
+    <button onclick="document.getElementById('certifs').scrollIntoView({behavior:'smooth'})">Certifications</button>
     <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">Projets</button>
     <button onclick="document.getElementById('stages').scrollIntoView({behavior:'smooth'})">Expériences</button>
     <button onclick="document.getElementById('formation').scrollIntoView({behavior:'smooth'})">Formation</button>
@@ -30,6 +31,24 @@
 <section id="skills">
   <h3>Compétences Techniques </h3>
 
+  <h4>Cybersécurité</h4>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
+    <div class="card">SIEM – analyse de logs et qualification d'alertes</div>
+    <div class="card">Microsoft Defender / CVSS / OWASP Top 10</div>
+    <div class="card">Audit réseau – Nmap, Wireshark</div>
+    <div class="card">ISO 27001 / 27002 / 27005, EBIOS RM, NIST</div>
+    <div class="card">PCA / PRA et sauvegarde</div>
+  </div>
+
+  <h4>Systèmes &amp; Réseaux</h4>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
+    <div class="card">Windows / Windows Server, Active Directory</div>
+    <div class="card">Linux (Debian)</div>
+    <div class="card">TCP/IP, DNS, DHCP, VLAN, VPN, pare-feu</div>
+    <div class="card">VMware, Docker</div>
+    <div class="card">GLPI, ITIL, support N1 / N2</div>
+  </div>
+
   <h4>Langages de programmation</h4>
   <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); display:grid;">
     <div class="card">Python</div>
@@ -37,6 +56,7 @@
     <div class="card">JavaScript</div>
      <div class="card">HTML / CSS</div>
     <div class="card">SQL </div>
+    <div class="card">PowerShell / Bash</div>
   </div>
 
   <h4>Frameworks & Librairies & Technologies Backend</h4>
@@ -86,7 +106,20 @@
     <div class="card">2021 – GCE Advanced Level – <strong>Complexe Scolaire Bilingue Marie Albert Prestige</strong></div>
     <div class="card">2022-2024 – Classes Préparatoires MPSI –<strong>Prepas Internationales</strong> </div>
     <div class="card">2024-2025 – Stage Réseaux & Cybersécurité - <strong> Wilson Technologie</strong> (en parallèle Udemy Online Classes)</div>
-    <div class="card">2025 – En cours – <strong> École IT </strong><br> Architecture des systèmes d'information</div>
+    <div class="card">2025-2026 – Bac+3 – <strong> École IT, Orléans </strong><br> Architecture des systèmes d'information</div>
+    <div class="card">2026-2028 – En cours – <strong> EFREI Paris </strong><br> Mastère Cybersécurité, Réseaux &amp; Cloud</div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifs">
+  <h3>Certifications</h3>
+  <div class="card-container" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); display:grid;">
+    <div class="card">✅ Cisco – <strong>Ethical Hacker</strong></div>
+    <div class="card">✅ Cisco – <strong>Introduction to Cybersecurity</strong></div>
+    <div class="card">✅ Cisco – <strong>Networking Basics</strong></div>
+    <div class="card">📚 CompTIA <strong>Security+</strong> – en préparation</div>
+    <div class="card">🎯 Pratique régulière sur <strong>TryHackMe</strong> et <strong>HackTheBox</strong></div>
   </div>
 </section>
 
@@ -94,6 +127,18 @@
 <section id="projects">
   <h3>Projets</h3>
   <div class="projects-grid">
+    <div class="card">
+      <h4>🔐 MSPR – Sécurisation du SI d'un hôpital</h4>
+      <p>Projet de groupe (EFREI, en cours, rendu janvier 2027) : maquette du SI d'un centre hospitalier fictif sur VMware, avec Active Directory, pare-feu OPNsense et SIEM Wazuh. Ma partie : VM PACS / IRM / sauvegarde, sauvegarde hors domaine, PRA, coordination de l'équipe et dépôt Git.</p>
+    </div>
+    <div class="card">
+      <h4>🛡️ DevSecOps – OWASP Top 10 2025</h4>
+      <p>Projet de groupe (EFREI, octobre 2026) : identification d'une vulnérabilité avec des outils dédiés, correction proposée et vérifiée, environnement de test pour valider les outils et procédure de mise en œuvre réutilisable par les autres groupes.</p>
+    </div>
+    <div class="card">
+      <h4>🎫 Service desk GLPI</h4>
+      <p>GLPI installé sur Debian 13 (SSH, MariaDB, cron) et configuré selon ITIL : catégories, groupes N1 / N2 / N3, SLA / OLA, escalades, règles métier, gabarits, problèmes et changements, base de connaissances et tableau de bord.</p>
+    </div>
     <div class="card">
       <h4>HyperFresh</h4>
       <p>MVP anti-gaspillage pour une chaîne d’hypermarchés fictive. Transforme les invendus en opportunité commerciale, fidélise les étudiants et améliore l’image RSE.</p>
@@ -106,8 +151,8 @@
     </div>
     <div class="card">
       <h4>TP SQL collaboratif</h4>
-      <p>Projet en groupe sur SQL / PostgreSQL visant à concevoir et interroger une base de données complète, avec import/export et scripts d’analyse.</p>
-      <p><a href="https://github.com/Daizy-22/TP-SQL" target="_blank">Voir le projet sur GitHub</a></p>
+      <p>Projet en groupe sur MySQL : base de données d'une plateforme de cours en ligne, avec modélisation, requêtes d'analyse, vues, index (EXPLAIN) et transactions.</p>
+      <p><a href="https://github.com/Daizy-22/Tp-sql-Groupe-Daizy-Evrad" target="_blank">Voir le projet sur GitHub</a></p>
     </div>
     <div class="card">
       <h4>Site Web RHProAfrica</h4>
